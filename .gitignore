@@ -35,6 +35,29 @@ artifacts/
 *.mdf
 *.ldf
 *.ndf
-*.vscode/
+.vscode/
 *.env
 *.local.settings.json
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Libs (client-side packages)
+wwwroot/lib/
+
+# User-specific
+*.swp
+*.swn
+*.swo
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Test results
+TestResults/
