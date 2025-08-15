@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.exe
+*.app
+*.log
+*.obj
+*.bin
+*.cache
+*.pdb
+*.mdb
+
+# ASP.NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Razor Pages
+*.cshtml.cs
+*.cshtml.g.cs
+
+# Others
+*.dbmdl
+*.bak
+*.sql
+*.sqlite
+*.mdf
+*.ldf
+*.ndf
+*.vscode/
+*.env
+*.local.settings.json
